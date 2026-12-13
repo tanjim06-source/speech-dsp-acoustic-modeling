@@ -5,3 +5,4 @@ venv/
 data/*
 !data/.gitkeep
 *.wav
+docs/papers/*.pdf
